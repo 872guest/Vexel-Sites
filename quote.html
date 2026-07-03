@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get a Quote — Vexel Websites</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/vexel-logo.png" alt="Vexel logo">
+      <span>Vexel Websites<small>a Vexel branch</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#why">Why a website</a>
+      <a href="index.html#choose-us">Why us</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="index.html" class="btn btn-ghost btn-sm">Back home</a>
+    </div>
+  </div>
+</nav>
+
+<div class="quote-hero wrap">
+  <span class="eyebrow">Free, no-obligation quote</span>
+  <h1>Tell us about your business</h1>
+  <p>The more detail you give us here, the more accurate your quote will be — and the less back-and-forth needed before we get started. Fields marked <span style="color:#2F5FF6;font-weight:600;">*</span> are required.</p>
+</div>
+
+<form class="quote-form" id="quoteForm" novalidate>
+
+  <!-- STEP 1 -->
+  <div class="form-step">
+    <span class="step-num">01 / 07</span>
+    <h3>Your contact info</h3>
+    <p class="step-desc">Who we'll be talking to about this project.</p>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Full name<span class="req">*</span></label>
+        <input type="text" name="Full Name" required>
+      </div>
+      <div class="field">
+        <label>Business name<span class="req">*</span></label>
+        <input type="text" name="Business Name" required>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Email address<span class="req">*</span></label>
+        <input type="email" name="Email" required>
+      </div>
+      <div class="field">
+        <label>Phone number<span class="req">*</span></label>
+        <input type="tel" name="Phone" required>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Best time to contact you<span class="req">*</span></label>
+        <select name="Best Time To Contact" required>
+          <option value="">Select one</option>
+          <option>Morning (9am–12pm)</option>
+          <option>Afternoon (12pm–5pm)</option>
+          <option>Evening (5pm–8pm)</option>
+          <option>Anytime</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Preferred contact method<span class="req">*</span></label>
+        <select name="Preferred Contact Method" required>
+          <option value="">Select one</option>
+          <option>Email</option>
+          <option>Phone call</option>
+          <option>Text message</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="form-step">
+    <span class="step-num">02 / 07</span>
+    <h3>About your business</h3>
+    <p class="step-desc">Helps us understand who the site needs to speak to.</p>
+
+    <div class="field">
+      <label>Industry / type of business<span class="req">*</span></label>
+      <select name="Industry" required>
+        <option value="">Select one</option>
+        <option>Restaurant / food & beverage</option>
+        <option>Home & trade services (contractor, plumber, electrician, etc.)</option>
+        <option>Retail / boutique</option>
+        <option>Health, wellness, or personal care</option>
+        <option>Professional services (legal, accounting, consulting)</option>
+        <option>Real estate</option>
+        <option>Automotive</option>
+        <option>Nonprofit / community organization</option>
+        <option>Other</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Business address<span class="req">*</span></label>
+      <input type="text" name="Business Address" placeholder="Street, City, State, ZIP" required>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Years in business<span class="req">*</span></label>
+        <select name="Years In Business" required>
+          <option value="">Select one</option>
+          <option>Not yet open / pre-launch</option>
+          <option>Less than 1 year</option>
+          <option>1–3 years</option>
+          <option>4–10 years</option>
+          <option>10+ years</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Number of employees<span class="req">*</span></label>
+        <select name="Number Of Employees" required>
+          <option value="">Select one</option>
+          <option>Just me</option>
+          <option>2–5</option>
+          <option>6–20</option>
+          <option>21+</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Do you currently have a website?<span class="req">*</span></label>
+      <select name="Currently Has Website" id="hasWebsite" required>
+        <option value="">Select one</option>
+        <option>No</option>
+        <option>Yes, and it needs to be replaced</option>
+        <option>Yes, just needs updates</option>
+      </select>
+    </div>
+
+    <div class="field" id="currentUrlField" style="display:none;">
+      <label>Current website URL<span class="opt">optional</span></label>
+      <input type="url" name="Current Website URL" placeholder="https://">
+    </div>
+
+    <div class="field">
+      <label>Social media links<span class="opt">optional</span></label>
+      <input type="text" name="Social Media Links" placeholder="Instagram, Facebook, etc. — one per line or comma-separated">
+    </div>
+  </div>
+
+  <!-- STEP 3 -->
+  <div class="form-step">
+    <span class="step-num">03 / 07</span>
+    <h3>Project details</h3>
+    <p class="step-desc">What the site needs to do for you.</p>
+
+    <div class="field">
+      <label>Main goal for the website<span class="req">*</span></label>
+      <textarea name="Main Goal" placeholder="e.g. Get more phone calls for quotes, sell products online, look more established, let people book appointments..." required></textarea>
+    </div>
+
+    <div class="field">
+      <label>Must-have features<span class="req">*</span> <span class="hint" style="display:inline;">(select at least one)</span></label>
+      <div class="check-grid">
+        <label class="check-item"><input type="checkbox" name="feature" value="Online booking / appointments"> Online booking / appointments</label>
+        <label class="check-item"><input type="checkbox" name="feature" value="Online store / e-commerce"> Online store / e-commerce</label>
+        <label class="check-item"><input type="checkbox" name="feature" value="Photo gallery"> Photo gallery</label>
+        <label class="check-item"><input type="checkbox" name="feature" value="Blog / news section"> Blog / news section</label>
+        <label class="check-item"><input type="checkbox" name="feature" value="Contact / quote form"> Contact / quote form</label>
+        <label class="check-item"><input type="checkbox" name="feature" value="Customer reviews / testimonials"> Customer reviews / testimonials</label>
+        <label class="check-item"><input type="checkbox" name="feature" value="Menu display"> Menu display</label>
+        <label class="check-item"><input type="checkbox" name="feature" value="Map / directions"> Map / directions</label>
+        <label class="check-item"><input type="checkbox" name="feature" value="Email newsletter signup"> Email newsletter signup</label>
+        <label class="check-item"><input type="checkbox" name="feature" value="Multiple staff/team profiles"> Staff / team profiles</label>
+      </div>
+      <p class="hint" id="featureError" style="display:none;color:#C0392B;">Please select at least one feature.</p>
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Estimated number of pages<span class="req">*</span></label>
+        <select name="Estimated Pages" required>
+          <option value="">Select one</option>
+          <option>1 (single page)</option>
+          <option>2–5 pages</option>
+          <option>6–10 pages</option>
+          <option>Not sure — need advice</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Is your content ready?<span class="req">*</span></label>
+        <select name="Content Ready" required>
+          <option value="">Select one</option>
+          <option>Yes, text and photos ready</option>
+          <option>Some of it</option>
+          <option>No, need help creating it</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Do you have a logo?<span class="req">*</span></label>
+      <select name="Has Logo" required>
+        <option value="">Select one</option>
+        <option>Yes, finished logo ready</option>
+        <option>Yes, but it needs work</option>
+        <option>No, need one designed</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- STEP 4 -->
+  <div class="form-step">
+    <span class="step-num">04 / 07</span>
+    <h3>Design preferences</h3>
+    <p class="step-desc">Gives us a starting point before the first draft.</p>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Style preference<span class="req">*</span></label>
+        <select name="Style Preference" required>
+          <option value="">Select one</option>
+          <option>Clean & modern</option>
+          <option>Warm & traditional</option>
+          <option>Bold & colorful</option>
+          <option>Minimal & elegant</option>
+          <option>Not sure — trust your judgment</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Preferred colors<span class="req">*</span></label>
+        <input type="text" name="Preferred Colors" placeholder="e.g. Navy and white, or 'match my logo'" required>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Websites you like the look of<span class="opt">optional</span></label>
+      <textarea name="Reference Websites" placeholder="Paste a couple of URLs and what you like about them"></textarea>
+    </div>
+  </div>
+
+  <!-- STEP 5 -->
+  <div class="form-step">
+    <span class="step-num">05 / 07</span>
+    <h3>Domain name</h3>
+    <p class="step-desc">The web address customers will type in to find you.</p>
+
+    <div class="field">
+      <label>Domain name you'd like (without extension)<span class="req">*</span></label>
+      <input type="text" name="Desired Domain Name" placeholder="e.g. mainstcoffee" required>
+    </div>
+
+    <div class="field">
+      <label>Preferred domain extension<span class="req">*</span></label>
+      <div class="radio-domains">
+        <label class="domain-option"><input type="radio" name="Domain Extension" value=".com" required> <span class="tld">.com</span> — most recognized, best default choice</label>
+        <label class="domain-option"><input type="radio" name="Domain Extension" value=".co"> <span class="tld">.co</span> — short, modern alternative if .com is taken</label>
+        <label class="domain-option"><input type="radio" name="Domain Extension" value=".net"> <span class="tld">.net</span> — common fallback option</label>
+        <label class="domain-option"><input type="radio" name="Domain Extension" value=".biz"> <span class="tld">.biz</span> — clearly signals a business site</label>
+        <label class="domain-option"><input type="radio" name="Domain Extension" value="Not sure — need advice"> <span class="tld">Not sure</span> — advise me on the best option</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Backup domain ideas<span class="opt">optional</span></label>
+      <input type="text" name="Backup Domain Ideas" placeholder="A couple of alternates in case your first choice is taken">
+    </div>
+  </div>
+
+  <!-- STEP 6 -->
+  <div class="form-step">
+    <span class="step-num">06 / 07</span>
+    <h3>Budget & timeline</h3>
+    <p class="step-desc">So the quote we send back is realistic for your situation.</p>
+
+    <div class="field-row">
+      <div class="field">
+        <label>Budget range<span class="req">*</span></label>
+        <select name="Budget Range" required>
+          <option value="">Select one</option>
+          <option>Under $500</option>
+          <option>$500–$1,500</option>
+          <option>$1,500–$3,000</option>
+          <option>$3,000+</option>
+          <option>Not sure — send recommendations</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Desired launch date<span class="req">*</span></label>
+        <input type="date" name="Desired Launch Date" required>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>How urgent is this?<span class="req">*</span></label>
+      <select name="Urgency" required>
+        <option value="">Select one</option>
+        <option>Urgent — need it as soon as possible</option>
+        <option>Normal — within the next couple months</option>
+        <option>No rush — just exploring for now</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- STEP 7 -->
+  <div class="form-step">
+    <span class="step-num">07 / 07</span>
+    <h3>Anything else</h3>
+    <p class="step-desc">Optional, but useful.</p>
+
+    <div class="field">
+      <label>Additional notes<span class="opt">optional</span></label>
+      <textarea name="Additional Notes" placeholder="Anything else we should know before quoting your project"></textarea>
+    </div>
+  </div>
+
+  <div class="quote-form" style="padding:0;margin:0;">
+    <div class="form-submit">
+      <button type="submit" class="btn btn-primary">Send my quote request</button>
+      <p class="form-note">This opens your email app with everything filled in, addressed to hello@vexelwebsites.com. Review it and hit send.</p>
+    </div>
+  </div>
+</form>
+
+<footer>
+  <div class="wrap">
+    <span class="brand"><img src="assets/vexel-logo.png" alt="Vexel logo" style="height:20px;"> Vexel Websites</span>
+    <span>&copy; 2026 Vexel Websites. A Vexel branch.</span>
+  </div>
+</footer>
+
+<script>
+  // Show / hide "current website URL" field based on selection
+  const hasWebsite = document.getElementById('hasWebsite');
+  const currentUrlField = document.getElementById('currentUrlField');
+  hasWebsite.addEventListener('change', () => {
+    currentUrlField.style.display = hasWebsite.value.startsWith('Yes') ? 'block' : 'none';
+  });
+
+  const QUOTE_EMAIL = 'hello@vexelwebsites.com';
+  const form = document.getElementById('quoteForm');
+  const featureError = document.getElementById('featureError');
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    // Native validation for standard required fields
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    // Custom validation: at least one feature checkbox checked
+    const features = Array.from(form.querySelectorAll('input[name="feature"]:checked')).map(i => i.value);
+    if (features.length === 0) {
+      featureError.style.display = 'block';
+      featureError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    featureError.style.display = 'none';
+
+    // Build the email body from every field in order
+    const lines = [];
+    const seen = new Set();
+    const formData = new FormData(form);
+
+    for (const el of form.elements) {
+      if (!el.name || seen.has(el.name)) continue;
+      if (el.type === 'checkbox' || el.type === 'radio') continue;
+      seen.add(el.name);
+      const value = formData.get(el.name) || '(not provided)';
+      lines.push(el.name.replace(/_/g, ' ') + ': ' + value);
+    }
+
+    lines.push('Must-have Features: ' + features.join(', '));
+
+    const domainExt = formData.get('Domain Extension') || '(not selected)';
+    // domain extension already captured above via loop skip; add manually
+    lines.push('Domain Extension: ' + domainExt);
+
+    const subject = 'Website Quote Request — ' + (formData.get('Business Name') || 'New Lead');
+    const body = lines.join('\n');
+
+    const mailto = 'mailto:' + QUOTE_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    window.location.href = mailto;
+  });
+</script>
+
+</body>
+</html>
